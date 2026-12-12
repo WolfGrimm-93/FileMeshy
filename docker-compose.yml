@@ -82,7 +82,7 @@ services:
     # Pin de versión + digest (Ronda 10) -- mismo criterio que postgres arriba.
     # 7.4.11-alpine vigente al 2026-09-22 (confirmado con `redis-server
     # --version` corriendo la imagen real).
-    image: redis:7.4.11-alpine@sha256:858f009f9709ce576febc734aa78b8f6d624b82571f9ddb6bda4377c833b3499
+    image: redis:8.12.1-alpine@sha256:87c61606a75b9881ae72965b6c1e3a6d676294877cad108035812c34b06b7434
     ports:
       - "58105:6379"
     healthcheck:
