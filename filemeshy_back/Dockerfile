@@ -2,7 +2,7 @@
 # Python 3.11.x + base Debian que se actualizan sin aviso en cualquier
 # rebuild). Python 3.11.16 confirmado en vivo con `python3 --version`
 # corriendo la imagen real, digest vigente al 2026-09-22.
-FROM python:3.11-slim@sha256:da047cb8f9d1d98e5c070f5300ba9f7274e33b8fc0e5be5ed88740aed1b95ba9
+FROM python:3.13-slim@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7
 
 WORKDIR /app
 
